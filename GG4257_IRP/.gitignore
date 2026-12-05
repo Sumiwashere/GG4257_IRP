@@ -1,0 +1,6 @@
+walk_networks/
+*.graphml
+cache/
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
